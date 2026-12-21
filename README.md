@@ -119,5 +119,4 @@ Topics:
 
 * https://www.w3schools.com/
 * https://dou.ua/forums/topic/44277/
-* https://dou.ua/lenta/articles/interview-qa/
 * https://www.ministryoftesting.com/articles/websites-to-practice-testing
